@@ -1,6 +1,13 @@
-# Ten Git Scope 0.2.2
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cernovale-reverse.svg">
+  <img src="assets/cernovale-primary.svg" width="240" alt="Cernovale">
+</picture>
 
-Official [TEN company website](https://ten-studio.workspace-390700.chatgpt.site).
+# Cernovale Git Scope 0.2.2
+
+[Cernovale official website](https://cernovale-studio-review.workspace-390700.chatgpt.site/)
+
+Originally published as Ten Git Scope. The repository URL, CLI and existing MIT code license remain unchanged.
 
 A dependency-free Python CLI for auditing the Git commit history reachable from a specified ref. Designed for reproducible educational grading and repository maintenance checks, not for measuring developer productivity or grant eligibility.
 
@@ -58,4 +65,4 @@ This prototype buffers log output in memory; huge repositories may need streamin
 
 Offline regression tests cover blobless and treeless local fixtures, SHA-1 and SHA-256, and missing required commits. They inspect Git's Trace2 child-process events and confirm an unchanged object store during offline audits. These tests used a local file transport; HTTP and SSH remotes were not tested. See [Git’s partial clone documentation](https://git-scm.com/docs/partial-clone).
 
-License: MIT. AI-assisted implementation prepared for Ten; no claim of external review or production readiness. No third-party project source code was imported in this revision.
+License: MIT for the existing software. Cernovale logo artwork identifies the project and is not licensed for reuse under the software license. AI-assisted implementation originally prepared for Ten; no claim of external review or production readiness. No third-party project source code was imported in this revision.
