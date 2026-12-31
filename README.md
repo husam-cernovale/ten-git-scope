@@ -11,6 +11,12 @@ Originally published as Ten Git Scope. The repository URL, CLI and existing MIT 
 
 A dependency-free Python CLI for auditing the Git commit history reachable from a specified ref. Designed for reproducible educational grading and repository maintenance checks, not for measuring developer productivity or grant eligibility.
 
+## CLI preview
+
+![Real Git Scope JSON result showing two Alice commits selected from a synthetic three-commit history; Bob’s commit is excluded.](assets/git-scope-cli-preview.jpg)
+
+The evidence graphic shows the actual output of `python3 git_scope.py --repo . --author Alice --json`, run inside a synthetic, complete three-commit Git repository with two commits by Alice Example and one by Bob Example. It was captured using Python 3.12.16 and Git 2.56.1; the commit hashes are those of the local fixture. The display is an illustration of CLI output, not a graphical application interface. To reproduce, initialize a test repository, create three commits with the corresponding author names, and run the command using the project script.
+
 ## Why
 
 `git log` already offers many filters. This wrapper gives automation scripts a single JSON contract, literal filters, explicit UTC-offset time bounds, a resolved commit ID for reproducibility, and a deliberate refusal to count shallow history silently. The traversal filters the selected timestamp after visiting history, avoiding date-based pruning when timestamps are nonmonotonic.
